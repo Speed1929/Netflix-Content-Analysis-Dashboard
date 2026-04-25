@@ -1,4 +1,5 @@
 🎬 Netflix Content Analysis Dashboard
+
 📌 Project Overview:
 This project analyzes Netflix’s content library to uncover trends in content distribution, genre popularity, and growth over time. The dashboard helps understand how Netflix has evolved globally and what type of content dominates the platform.
 
@@ -29,15 +30,16 @@ Certain countries contribute more content than others
 📂 Dataset:
 Source: Netflix Titles Dataset (Kaggle)
 Contains information about titles, genre, country, release year, etc.
-🚀 Business Value
 
+🚀 Business Value
 This dashboard can help:
 Content strategists understand trends
 Identify high-demand genres
 Support decision-making for content investment
 
 📸 Dashboard Preview:
-(Add screenshot here – VERY IMPORTANT)
+Screenshot 2026-04-25 162029.png
+
 
 💡 Learnings:
 Data cleaning using Power Query
