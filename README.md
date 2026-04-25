@@ -1,22 +1,46 @@
-1. Project Title
+🎬 Netflix Content Analysis Dashboard
+📌 Project Overview:
+This project analyzes Netflix’s content library to uncover trends in content distribution, genre popularity, and growth over time. The dashboard helps understand how Netflix has evolved globally and what type of content dominates the platform.
 
-#Netflix Content Analysis Dashboard
+🎯 Objective
+The goal of this project is to:
+Identify content growth trends over time
+Analyze genre popularity
+Understand country-wise content distribution
+Compare Movies vs TV Shows
 
-2. Objective
-
-Analyze Netflix dataset to understand content trends, genres, and global distribution.
-
-3. Tools Used
+🛠️ Tools & Technologies:
 Power BI
-Power Query
-DAX
-4. Key Features
-KPI Cards (Movies, TV Shows, Total Titles)
-Top 5 Genre Analysis
-Trend over time
-Country-wise distribution
-Interactive slicers
-5. Insights
-Most content added after 2015
-Movies dominate platform
-Drama & International genres are popular
+Power Query (Data Cleaning & Transformation)
+
+📊 Dashboard Features:
+📌 KPI Cards: Total Titles, Movies, TV Shows
+📌 Top 5 Genres Analysis
+📌 Content Growth Trend (Year-wise)
+📌 Country-wise Distribution Map
+📌 Interactive Slicers for dynamic filtering
+
+📈 Key Insights:
+Significant increase in content after 2015
+Movies dominate the platform compared to TV Shows
+Drama and International genres are the most popular
+Certain countries contribute more content than others
+
+📂 Dataset:
+Source: Netflix Titles Dataset (Kaggle)
+Contains information about titles, genre, country, release year, etc.
+🚀 Business Value
+
+This dashboard can help:
+Content strategists understand trends
+Identify high-demand genres
+Support decision-making for content investment
+
+📸 Dashboard Preview:
+(Add screenshot here – VERY IMPORTANT)
+
+💡 Learnings:
+Data cleaning using Power Query
+Creating relationships and data model
+Building interactive dashboards
+Writing basic DAX measures
