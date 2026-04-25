@@ -39,7 +39,7 @@ Support decision-making for content investment
 
 📸 Dashboard Preview:
 Screenshot 2026-04-25 162029.png
-
+Screenshot 2026-04-25 162047.png
 
 💡 Learnings:
 Data cleaning using Power Query
